@@ -16,30 +16,28 @@ const geistMono = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Abdul Basit | Full Stack Developer & AI Automation Expert",
+  title: "Ramesh Putta | Computer Science Student",
   description:
-    "Explore the portfolio of Abdul Basit, a Professional Full Stack Developer specializing in Next.js, AI Automation, and modern web solutions. Built for performance and user experience.",
+    "Portfolio of Ramesh Putta, a Computer Science student building full-stack web applications.",
   keywords: [
-    "Abdul Basit",
-    "Full Stack Developer",
-    "Next.js Portfolio",
-    "AI Automation",
-    "Software Engineer",
+    "Ramesh Putta",
+    "Computer Science Student",
+    "Full-stack Developer",
+    "Web Developer",
     "React Developer",
   ],
-  authors: [{ name: "Abdul Basit" }],
+  authors: [{ name: "Ramesh Putta" }],
   openGraph: {
-    title: "Abdul Basit | Personal Portfolio",
+    title: "Ramesh Putta | Personal Portfolio",
     description:
-      "Full Stack Developer & AI Automation Expert — Building the future of the web.",
-    url: "https://abdulbasit-005.vercel.app",
-    siteName: "Abdul Basit Portfolio",
+      "Computer Science student building full-stack web applications.",
+    siteName: "Ramesh Putta Portfolio",
     images: [
       {
         url: "/Website-overview.png",
         width: 1200,
         height: 630,
-        alt: "Abdul Basit Portfolio Overview",
+        alt: "Ramesh Putta Portfolio Overview",
       },
     ],
     locale: "en_US",
@@ -47,7 +45,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Abdul Basit | Full Stack Developer",
+    title: "Ramesh Putta | Computer Science Student",
     description: "Building modern web applications and AI automations.",
     images: ["/Website-overview.png"],
   },

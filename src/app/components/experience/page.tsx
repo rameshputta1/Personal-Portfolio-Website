@@ -46,13 +46,13 @@ function Experience() {
           <div className="mb-20 md:mb-32">
             <div className="flex items-center gap-3 text-red-500 mb-2">
               <span className="text-sm font-bold uppercase tracking-[0.3em]">
-                Career
+                06 / Journey
               </span>
             </div>
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white leading-tight">
-              Professional{" "}
+              Development{" "}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-500 to-red-800">
-                Experience
+                Journey
               </span>
             </h2>
           </div>

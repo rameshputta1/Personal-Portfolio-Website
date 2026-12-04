@@ -47,7 +47,7 @@ function Skills() {
               <div className="flex items-center gap-3 text-red-500">
                 <span className="w-8 h-[1px] bg-red-500/50"></span>
                 <span className="text-xs font-bold uppercase tracking-[0.5em]">
-                  Inventory
+                  04 / Technical Skills
                 </span>
                 <span className="w-8 h-[1px] bg-red-500/50"></span>
               </div>

@@ -41,6 +41,14 @@ const ContactWithoutCaptcha = () => {
       publicKey: process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY ?? "",
     };
 
+    if (!serviceID || !templateID || !options.publicKey) {
+      setIsLoading(false);
+      toast.info(
+        "Contact form setup is pending. Please add EmailJS environment variables.",
+      );
+      return;
+    }
+
     const templateParams = {
       from_name: input.name,
       email: input.email,

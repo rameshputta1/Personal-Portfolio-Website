@@ -1,13 +1,13 @@
-
-# 🌐 Abdul Basit — Personal Portfolio
+# 🌐 Ramesh Putta — Personal Portfolio
 
 Welcome to my **developer portfolio** built with **Next.js 15**, **Tailwind CSS**, and modern web tools. This site showcases my journey, skills, and projects — all wrapped in a sleek, animated, and responsive UI.
 
 ---
+
 ## 📸 Screenshot
 
-![Homepage of Abdul Basit’s Portfolio](public/Website-overview.png)
----
+## ![Homepage preview](public/Website-overview.png)
+
 ## 🚀 Live Demo
 
 🔗 [Visit Portfolio Website](https://abdul-basit-portfolio-website.vercel.app/)
@@ -18,7 +18,6 @@ Welcome to my **developer portfolio** built with **Next.js 15**, **Tailwind CSS*
 
 - ⚡ **Framework**: [Next.js 15](https://nextjs.org/)
 - 🎨 **Styling**: [Tailwind CSS 3](https://tailwindcss.com/)
-- 💻 **TypeScript**: Fully typed components & utilities
 - 🧩 **Animations**: [Lottie React](https://www.npmjs.com/package/lottie-react)
 - 📧 **Contact**: [EmailJS](https://www.emailjs.com/) integration
 - 📦 **PWA Ready**: Uses [`@ducanh2912/next-pwa`](https://www.npmjs.com/package/@ducanh2912/next-pwa)
@@ -92,7 +91,7 @@ NEXT_PUBLIC_EMAILJS_PUBLIC_KEY=
 
 ## 📦 Deployment
 
-deployed  [here](https://abdul-basit-portfolio-website.vercel.app/)
+deployed [here](https://abdul-basit-portfolio-website.vercel.app/)
 
 ---
 
@@ -106,6 +105,8 @@ This project is open-source and available under the [MIT License](LICENSE).
 
 Got a project in mind or just want to say hi?
 
-📧 [rajaabdulbasit005@gmail.com](mailto:rajaabdulbasit005@gmail.com)  
+📧 Professional email can be added to `utils/Data/PersonalData.ts` when available.
+
+```
 
 ```

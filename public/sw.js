@@ -1,38 +1,38 @@
 if (!self.define) {
-  let s,
-    e = {};
+  let e,
+    s = {};
   const a = (a, i) => (
     (a = new URL(a + ".js", i).href),
-    e[a] ||
-      new Promise((e) => {
+    s[a] ||
+      new Promise((s) => {
         if ("document" in self) {
-          const s = document.createElement("script");
-          (s.src = a), (s.onload = e), document.head.appendChild(s);
-        } else (s = a), importScripts(a), e();
+          const e = document.createElement("script");
+          ((e.src = a), (e.onload = s), document.head.appendChild(e));
+        } else ((e = a), importScripts(a), s());
       }).then(() => {
-        let s = e[a];
-        if (!s) throw new Error(`Module ${a} didn’t register its module`);
-        return s;
+        let e = s[a];
+        if (!e) throw new Error(`Module ${a} didn’t register its module`);
+        return e;
       })
   );
   self.define = (i, c) => {
-    const o =
-      s ||
+    const n =
+      e ||
       ("document" in self ? document.currentScript.src : "") ||
       location.href;
-    if (e[o]) return;
-    let n = {};
-    const l = (s) => a(s, o),
-      r = { module: { uri: o }, exports: n, require: l };
-    e[o] = Promise.all(i.map((s) => r[s] || l(s))).then((s) => (c(...s), n));
+    if (s[n]) return;
+    let l = {};
+    const o = (e) => a(e, n),
+      r = { module: { uri: n }, exports: l, require: o };
+    s[n] = Promise.all(i.map((e) => r[e] || o(e))).then((e) => (c(...e), l));
   };
 }
-define(["./workbox-3c9d0171"], function (s) {
+define(["./workbox-f1770938"], function (e) {
   "use strict";
-  importScripts(),
+  (importScripts(),
     self.skipWaiting(),
-    s.clientsClaim(),
-    s.precacheAndRoute(
+    e.clientsClaim(),
+    e.precacheAndRoute(
       [
         {
           url: "/Pwa-logos/Logo-v1-black-file-icon.png",
@@ -235,184 +235,152 @@ define(["./workbox-3c9d0171"], function (s) {
           revision: "14e1dcd6ea8afc2ba2f5ac14623400fc",
         },
         {
-          url: "/_next/static/chunks/0b0944fb-cc2a283d2674b13b.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
+          url: "/_next/static/chunks/125-18706ee4ef974e82.js",
+          revision: "u-wnTS8Q7LR5Djf7xMzcg",
         },
         {
-          url: "/_next/static/chunks/139-61f8f6e184288239.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
+          url: "/_next/static/chunks/143-377a9f827cbd9268.js",
+          revision: "u-wnTS8Q7LR5Djf7xMzcg",
         },
         {
-          url: "/_next/static/chunks/16-df09264e7d732cda.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
+          url: "/_next/static/chunks/203.2b4c1ee4fbe3a7cf.js",
+          revision: "2b4c1ee4fbe3a7cf",
         },
         {
-          url: "/_next/static/chunks/16a011e1-1b8dabfdd2a5148a.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
+          url: "/_next/static/chunks/218.d8ec56f1948566fd.js",
+          revision: "d8ec56f1948566fd",
         },
         {
-          url: "/_next/static/chunks/172-63b207951d401aa9.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
+          url: "/_next/static/chunks/300-965d3a8ca48a6752.js",
+          revision: "u-wnTS8Q7LR5Djf7xMzcg",
         },
         {
-          url: "/_next/static/chunks/1727213d-9f74e80afe981e9d.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
+          url: "/_next/static/chunks/30a37ab2-743174d6a315d306.js",
+          revision: "u-wnTS8Q7LR5Djf7xMzcg",
         },
         {
-          url: "/_next/static/chunks/193-b43b62f2eeb827dc.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
+          url: "/_next/static/chunks/455-9626699e291c96d7.js",
+          revision: "u-wnTS8Q7LR5Djf7xMzcg",
         },
         {
-          url: "/_next/static/chunks/1d1a025a-fb97043ee3631782.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
+          url: "/_next/static/chunks/4bd1b696-69b5a592377d34e0.js",
+          revision: "u-wnTS8Q7LR5Djf7xMzcg",
         },
         {
-          url: "/_next/static/chunks/262.76d4bdf271731806.js",
-          revision: "76d4bdf271731806",
+          url: "/_next/static/chunks/525-68b8e18f0e9fe980.js",
+          revision: "u-wnTS8Q7LR5Djf7xMzcg",
         },
         {
-          url: "/_next/static/chunks/329-e390cb48cc3b3431.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
+          url: "/_next/static/chunks/565-9905b837a3dc7548.js",
+          revision: "u-wnTS8Q7LR5Djf7xMzcg",
         },
         {
-          url: "/_next/static/chunks/427-c73cbb18b0aef98e.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
+          url: "/_next/static/chunks/5e22fd23-34a552b4d5ed3104.js",
+          revision: "u-wnTS8Q7LR5Djf7xMzcg",
         },
         {
-          url: "/_next/static/chunks/538-3f086e1fa2462417.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
+          url: "/_next/static/chunks/615-31c3213430a7f925.js",
+          revision: "u-wnTS8Q7LR5Djf7xMzcg",
         },
         {
-          url: "/_next/static/chunks/553-953d6db8a6d6cf6a.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
+          url: "/_next/static/chunks/618-b214d24ea8bb7192.js",
+          revision: "u-wnTS8Q7LR5Djf7xMzcg",
         },
         {
-          url: "/_next/static/chunks/647-28ca84bbe4c94044.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
+          url: "/_next/static/chunks/795d4814-46cd38a11f1cc7ac.js",
+          revision: "u-wnTS8Q7LR5Djf7xMzcg",
         },
         {
-          url: "/_next/static/chunks/6661209f-5521a435fe9bc2d4.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
+          url: "/_next/static/chunks/845-36eaf52a3d93766b.js",
+          revision: "u-wnTS8Q7LR5Djf7xMzcg",
         },
         {
-          url: "/_next/static/chunks/677-d7f893445c26eca1.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
+          url: "/_next/static/chunks/910-b81c42b7c62d88c5.js",
+          revision: "u-wnTS8Q7LR5Djf7xMzcg",
         },
         {
-          url: "/_next/static/chunks/711.c139de7ed55ab785.js",
-          revision: "c139de7ed55ab785",
+          url: "/_next/static/chunks/app/_not-found/page-8a896b67466a7c2f.js",
+          revision: "u-wnTS8Q7LR5Djf7xMzcg",
         },
         {
-          url: "/_next/static/chunks/77b0f844-bdde0de94596816f.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
+          url: "/_next/static/chunks/app/components/about/page-5cd8b2aa607b7aea.js",
+          revision: "u-wnTS8Q7LR5Djf7xMzcg",
         },
         {
-          url: "/_next/static/chunks/839-9066d2c29441031f.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
+          url: "/_next/static/chunks/app/components/capabilities/page-f4a815b7476b713b.js",
+          revision: "u-wnTS8Q7LR5Djf7xMzcg",
         },
         {
-          url: "/_next/static/chunks/8c0f1391-762fb2f711e259d9.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
+          url: "/_next/static/chunks/app/components/education/page-bf7f428e5c0b9379.js",
+          revision: "u-wnTS8Q7LR5Djf7xMzcg",
         },
         {
-          url: "/_next/static/chunks/900-d9fb5ee3a1137f27.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
+          url: "/_next/static/chunks/app/components/experience/page-4966eb8eb4eadee8.js",
+          revision: "u-wnTS8Q7LR5Djf7xMzcg",
         },
         {
-          url: "/_next/static/chunks/930-c5527ad409330579.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
+          url: "/_next/static/chunks/app/components/hero-section/page-7ed827c40f6788f8.js",
+          revision: "u-wnTS8Q7LR5Djf7xMzcg",
         },
         {
-          url: "/_next/static/chunks/962-1ceecf2585d84d62.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
+          url: "/_next/static/chunks/app/components/skills/page-2d8f2297378b1ef6.js",
+          revision: "u-wnTS8Q7LR5Djf7xMzcg",
         },
         {
-          url: "/_next/static/chunks/98ac4a98-0a32719322c99e7a.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
+          url: "/_next/static/chunks/app/layout-dada2cf824b439e8.js",
+          revision: "u-wnTS8Q7LR5Djf7xMzcg",
         },
         {
-          url: "/_next/static/chunks/app/_not-found/page-fc3fbcc801bfbb0a.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
+          url: "/_next/static/chunks/app/page-bc11f59dbfd93007.js",
+          revision: "u-wnTS8Q7LR5Djf7xMzcg",
         },
         {
-          url: "/_next/static/chunks/app/components/about/page-b2c15f3b92846fb2.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
+          url: "/_next/static/chunks/app/projects/%5Bid%5D/page-7171bc0bb2f3bbbb.js",
+          revision: "u-wnTS8Q7LR5Djf7xMzcg",
         },
         {
-          url: "/_next/static/chunks/app/components/education/page-783c09b3edae745d.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
+          url: "/_next/static/chunks/app/projects/page-f02738e37c82414a.js",
+          revision: "u-wnTS8Q7LR5Djf7xMzcg",
         },
         {
-          url: "/_next/static/chunks/app/components/experience/page-1dd520a2deeae6b0.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
+          url: "/_next/static/chunks/c15bf2b0-ab03a155d0d7e7fd.js",
+          revision: "u-wnTS8Q7LR5Djf7xMzcg",
         },
         {
-          url: "/_next/static/chunks/app/components/hero-section/page-b838b5a6a9b3f2ab.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
+          url: "/_next/static/chunks/f8025e75-798c90b793983ffc.js",
+          revision: "u-wnTS8Q7LR5Djf7xMzcg",
         },
         {
-          url: "/_next/static/chunks/app/components/skills/page-c01482a21b689bc1.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
+          url: "/_next/static/chunks/framework-d29117d969504448.js",
+          revision: "u-wnTS8Q7LR5Djf7xMzcg",
         },
         {
-          url: "/_next/static/chunks/app/layout-fa20bc2e1e10cecf.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
+          url: "/_next/static/chunks/main-8447b526b8a49ddb.js",
+          revision: "u-wnTS8Q7LR5Djf7xMzcg",
         },
         {
-          url: "/_next/static/chunks/app/page-0cd8bba5074154fa.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
+          url: "/_next/static/chunks/main-app-6c40186fc0710c18.js",
+          revision: "u-wnTS8Q7LR5Djf7xMzcg",
         },
         {
-          url: "/_next/static/chunks/app/projects/%5Bid%5D/page-5f005d26810c5499.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
+          url: "/_next/static/chunks/pages/_app-60989c630625b0d6.js",
+          revision: "u-wnTS8Q7LR5Djf7xMzcg",
         },
         {
-          url: "/_next/static/chunks/app/projects/page-293300393d70c68c.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
-        },
-        {
-          url: "/_next/static/chunks/d5b5b10f-1a58395c115ac4cc.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
-        },
-        {
-          url: "/_next/static/chunks/ec0747f2-9a6cbfbfce31bfa6.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
-        },
-        {
-          url: "/_next/static/chunks/ed4d8db7-91d243b4007f0d31.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
-        },
-        {
-          url: "/_next/static/chunks/framework-b9249f7c37b35cb8.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
-        },
-        {
-          url: "/_next/static/chunks/main-86251cadd781c94d.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
-        },
-        {
-          url: "/_next/static/chunks/main-app-6fd16b101a1f92df.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
-        },
-        {
-          url: "/_next/static/chunks/pages/_app-3310b91846e7f90c.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
-        },
-        {
-          url: "/_next/static/chunks/pages/_error-303528286be4d4ba.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
+          url: "/_next/static/chunks/pages/_error-8a20a8cc0e244b4c.js",
+          revision: "u-wnTS8Q7LR5Djf7xMzcg",
         },
         {
           url: "/_next/static/chunks/polyfills-42372ed130431b0a.js",
           revision: "846118c33b2c0e922d7b3a7676f81f6f",
         },
         {
-          url: "/_next/static/chunks/webpack-83a0523b4f032a88.js",
-          revision: "yxpU1g2vkuW18o668Dtko",
+          url: "/_next/static/chunks/webpack-7a38f7657df9db57.js",
+          revision: "u-wnTS8Q7LR5Djf7xMzcg",
         },
         {
-          url: "/_next/static/css/a77aec8abfce745b.css",
-          revision: "a77aec8abfce745b",
+          url: "/_next/static/css/511af4946f37bec8.css",
+          revision: "511af4946f37bec8",
         },
         {
           url: "/_next/static/css/de27f1c1334c3538.css",
@@ -427,16 +395,20 @@ define(["./workbox-3c9d0171"], function (s) {
           revision: "cbeb6d2d96eaa268b4b5beb0b46d9632",
         },
         {
-          url: "/_next/static/media/logo.0bc81e29.png",
-          revision: "e84339c72cfb0797e92a41952897083a",
+          url: "/_next/static/u-wnTS8Q7LR5Djf7xMzcg/_buildManifest.js",
+          revision: "9a41cb49d291c91fc6d4964a626b385c",
         },
         {
-          url: "/_next/static/yxpU1g2vkuW18o668Dtko/_buildManifest.js",
-          revision: "ae4709ebb81bb49c5d140b1b617bfa7d",
-        },
-        {
-          url: "/_next/static/yxpU1g2vkuW18o668Dtko/_ssgManifest.js",
+          url: "/_next/static/u-wnTS8Q7LR5Djf7xMzcg/_ssgManifest.js",
           revision: "b6652df95db52feb4daf4eca35380933",
+        },
+        {
+          url: "/chatx-preview.png",
+          revision: "01bfa44593d93e12dd3f389d27178e9e",
+        },
+        {
+          url: "/estore-preview.png",
+          revision: "04e4e20056348d7803fdbdc8150b5f72",
         },
         { url: "/logo.png", revision: "e84339c72cfb0797e92a41952897083a" },
         {
@@ -482,6 +454,7 @@ define(["./workbox-3c9d0171"], function (s) {
           url: "/placeholder/placeholder.png",
           revision: "c83aa10e488792c4e2e77a46ed396914",
         },
+        { url: "/profile.jpg", revision: "8192b4fe63832c08fb6da035827faa8b" },
         {
           url: "/projects/AI-image-generator/AI-image-generator.mp4",
           revision: "09158a42bc43a2b85704bfb7f5e7626d",
@@ -845,204 +818,204 @@ define(["./workbox-3c9d0171"], function (s) {
       ],
       { ignoreURLParametersMatching: [/^utm_/, /^fbclid$/] },
     ),
-    s.cleanupOutdatedCaches(),
-    s.registerRoute(
+    e.cleanupOutdatedCaches(),
+    e.registerRoute(
       "/",
-      new s.NetworkFirst({
+      new e.NetworkFirst({
         cacheName: "start-url",
         plugins: [
           {
-            cacheWillUpdate: async ({ response: s }) =>
-              s && "opaqueredirect" === s.type
-                ? new Response(s.body, {
+            cacheWillUpdate: async ({ response: e }) =>
+              e && "opaqueredirect" === e.type
+                ? new Response(e.body, {
                     status: 200,
                     statusText: "OK",
-                    headers: s.headers,
+                    headers: e.headers,
                   })
-                : s,
+                : e,
           },
         ],
       }),
       "GET",
     ),
-    s.registerRoute(
+    e.registerRoute(
       /^https:\/\/fonts\.(?:gstatic)\.com\/.*/i,
-      new s.CacheFirst({
+      new e.CacheFirst({
         cacheName: "google-fonts-webfonts",
         plugins: [
-          new s.ExpirationPlugin({ maxEntries: 4, maxAgeSeconds: 31536e3 }),
+          new e.ExpirationPlugin({ maxEntries: 4, maxAgeSeconds: 31536e3 }),
         ],
       }),
       "GET",
     ),
-    s.registerRoute(
+    e.registerRoute(
       /^https:\/\/fonts\.(?:googleapis)\.com\/.*/i,
-      new s.StaleWhileRevalidate({
+      new e.StaleWhileRevalidate({
         cacheName: "google-fonts-stylesheets",
         plugins: [
-          new s.ExpirationPlugin({ maxEntries: 4, maxAgeSeconds: 604800 }),
+          new e.ExpirationPlugin({ maxEntries: 4, maxAgeSeconds: 604800 }),
         ],
       }),
       "GET",
     ),
-    s.registerRoute(
+    e.registerRoute(
       /\.(?:eot|otf|ttc|ttf|woff|woff2|font.css)$/i,
-      new s.StaleWhileRevalidate({
+      new e.StaleWhileRevalidate({
         cacheName: "static-font-assets",
         plugins: [
-          new s.ExpirationPlugin({ maxEntries: 4, maxAgeSeconds: 604800 }),
+          new e.ExpirationPlugin({ maxEntries: 4, maxAgeSeconds: 604800 }),
         ],
       }),
       "GET",
     ),
-    s.registerRoute(
+    e.registerRoute(
       /\.(?:jpg|jpeg|gif|png|svg|ico|webp)$/i,
-      new s.StaleWhileRevalidate({
+      new e.StaleWhileRevalidate({
         cacheName: "static-image-assets",
         plugins: [
-          new s.ExpirationPlugin({ maxEntries: 64, maxAgeSeconds: 2592e3 }),
+          new e.ExpirationPlugin({ maxEntries: 64, maxAgeSeconds: 2592e3 }),
         ],
       }),
       "GET",
     ),
-    s.registerRoute(
+    e.registerRoute(
       /\/_next\/static.+\.js$/i,
-      new s.CacheFirst({
+      new e.CacheFirst({
         cacheName: "next-static-js-assets",
         plugins: [
-          new s.ExpirationPlugin({ maxEntries: 64, maxAgeSeconds: 86400 }),
+          new e.ExpirationPlugin({ maxEntries: 64, maxAgeSeconds: 86400 }),
         ],
       }),
       "GET",
     ),
-    s.registerRoute(
+    e.registerRoute(
       /\/_next\/image\?url=.+$/i,
-      new s.StaleWhileRevalidate({
+      new e.StaleWhileRevalidate({
         cacheName: "next-image",
         plugins: [
-          new s.ExpirationPlugin({ maxEntries: 64, maxAgeSeconds: 86400 }),
+          new e.ExpirationPlugin({ maxEntries: 64, maxAgeSeconds: 86400 }),
         ],
       }),
       "GET",
     ),
-    s.registerRoute(
+    e.registerRoute(
       /\.(?:mp3|wav|ogg)$/i,
-      new s.CacheFirst({
+      new e.CacheFirst({
         cacheName: "static-audio-assets",
         plugins: [
-          new s.RangeRequestsPlugin(),
-          new s.ExpirationPlugin({ maxEntries: 32, maxAgeSeconds: 86400 }),
+          new e.RangeRequestsPlugin(),
+          new e.ExpirationPlugin({ maxEntries: 32, maxAgeSeconds: 86400 }),
         ],
       }),
       "GET",
     ),
-    s.registerRoute(
+    e.registerRoute(
       /\.(?:mp4|webm)$/i,
-      new s.CacheFirst({
+      new e.CacheFirst({
         cacheName: "static-video-assets",
         plugins: [
-          new s.RangeRequestsPlugin(),
-          new s.ExpirationPlugin({ maxEntries: 32, maxAgeSeconds: 86400 }),
+          new e.RangeRequestsPlugin(),
+          new e.ExpirationPlugin({ maxEntries: 32, maxAgeSeconds: 86400 }),
         ],
       }),
       "GET",
     ),
-    s.registerRoute(
+    e.registerRoute(
       /\.(?:js)$/i,
-      new s.StaleWhileRevalidate({
+      new e.StaleWhileRevalidate({
         cacheName: "static-js-assets",
         plugins: [
-          new s.ExpirationPlugin({ maxEntries: 48, maxAgeSeconds: 86400 }),
+          new e.ExpirationPlugin({ maxEntries: 48, maxAgeSeconds: 86400 }),
         ],
       }),
       "GET",
     ),
-    s.registerRoute(
+    e.registerRoute(
       /\.(?:css|less)$/i,
-      new s.StaleWhileRevalidate({
+      new e.StaleWhileRevalidate({
         cacheName: "static-style-assets",
         plugins: [
-          new s.ExpirationPlugin({ maxEntries: 32, maxAgeSeconds: 86400 }),
+          new e.ExpirationPlugin({ maxEntries: 32, maxAgeSeconds: 86400 }),
         ],
       }),
       "GET",
     ),
-    s.registerRoute(
+    e.registerRoute(
       /\/_next\/data\/.+\/.+\.json$/i,
-      new s.StaleWhileRevalidate({
+      new e.StaleWhileRevalidate({
         cacheName: "next-data",
         plugins: [
-          new s.ExpirationPlugin({ maxEntries: 32, maxAgeSeconds: 86400 }),
+          new e.ExpirationPlugin({ maxEntries: 32, maxAgeSeconds: 86400 }),
         ],
       }),
       "GET",
     ),
-    s.registerRoute(
+    e.registerRoute(
       /\.(?:json|xml|csv)$/i,
-      new s.NetworkFirst({
+      new e.NetworkFirst({
         cacheName: "static-data-assets",
         plugins: [
-          new s.ExpirationPlugin({ maxEntries: 32, maxAgeSeconds: 86400 }),
+          new e.ExpirationPlugin({ maxEntries: 32, maxAgeSeconds: 86400 }),
         ],
       }),
       "GET",
     ),
-    s.registerRoute(
-      ({ sameOrigin: s, url: { pathname: e } }) =>
-        !(!s || e.startsWith("/api/auth/callback") || !e.startsWith("/api/")),
-      new s.NetworkFirst({
+    e.registerRoute(
+      ({ sameOrigin: e, url: { pathname: s } }) =>
+        !(!e || s.startsWith("/api/auth/callback") || !s.startsWith("/api/")),
+      new e.NetworkFirst({
         cacheName: "apis",
         networkTimeoutSeconds: 10,
         plugins: [
-          new s.ExpirationPlugin({ maxEntries: 16, maxAgeSeconds: 86400 }),
+          new e.ExpirationPlugin({ maxEntries: 16, maxAgeSeconds: 86400 }),
         ],
       }),
       "GET",
     ),
-    s.registerRoute(
-      ({ request: s, url: { pathname: e }, sameOrigin: a }) =>
-        "1" === s.headers.get("RSC") &&
-        "1" === s.headers.get("Next-Router-Prefetch") &&
+    e.registerRoute(
+      ({ request: e, url: { pathname: s }, sameOrigin: a }) =>
+        "1" === e.headers.get("RSC") &&
+        "1" === e.headers.get("Next-Router-Prefetch") &&
         a &&
-        !e.startsWith("/api/"),
-      new s.NetworkFirst({
+        !s.startsWith("/api/"),
+      new e.NetworkFirst({
         cacheName: "pages-rsc-prefetch",
         plugins: [
-          new s.ExpirationPlugin({ maxEntries: 32, maxAgeSeconds: 86400 }),
+          new e.ExpirationPlugin({ maxEntries: 32, maxAgeSeconds: 86400 }),
         ],
       }),
       "GET",
     ),
-    s.registerRoute(
-      ({ request: s, url: { pathname: e }, sameOrigin: a }) =>
-        "1" === s.headers.get("RSC") && a && !e.startsWith("/api/"),
-      new s.NetworkFirst({
+    e.registerRoute(
+      ({ request: e, url: { pathname: s }, sameOrigin: a }) =>
+        "1" === e.headers.get("RSC") && a && !s.startsWith("/api/"),
+      new e.NetworkFirst({
         cacheName: "pages-rsc",
         plugins: [
-          new s.ExpirationPlugin({ maxEntries: 32, maxAgeSeconds: 86400 }),
+          new e.ExpirationPlugin({ maxEntries: 32, maxAgeSeconds: 86400 }),
         ],
       }),
       "GET",
     ),
-    s.registerRoute(
-      ({ url: { pathname: s }, sameOrigin: e }) => e && !s.startsWith("/api/"),
-      new s.NetworkFirst({
+    e.registerRoute(
+      ({ url: { pathname: e }, sameOrigin: s }) => s && !e.startsWith("/api/"),
+      new e.NetworkFirst({
         cacheName: "pages",
         plugins: [
-          new s.ExpirationPlugin({ maxEntries: 32, maxAgeSeconds: 86400 }),
+          new e.ExpirationPlugin({ maxEntries: 32, maxAgeSeconds: 86400 }),
         ],
       }),
       "GET",
     ),
-    s.registerRoute(
-      ({ sameOrigin: s }) => !s,
-      new s.NetworkFirst({
+    e.registerRoute(
+      ({ sameOrigin: e }) => !e,
+      new e.NetworkFirst({
         cacheName: "cross-origin",
         networkTimeoutSeconds: 10,
         plugins: [
-          new s.ExpirationPlugin({ maxEntries: 32, maxAgeSeconds: 3600 }),
+          new e.ExpirationPlugin({ maxEntries: 32, maxAgeSeconds: 3600 }),
         ],
       }),
       "GET",
-    );
+    ));
 });

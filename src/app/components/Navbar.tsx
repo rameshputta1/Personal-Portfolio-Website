@@ -1,6 +1,4 @@
 "use client";
-import img from "@/../public/logo.png";
-import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState, useEffect } from "react";
@@ -8,9 +6,10 @@ import { Link as ScrollLink } from "react-scroll";
 
 const navItems = [
   { label: "About", to: "about" },
-  { label: "Experience", to: "experience" },
-  { label: "Skills", to: "skills" },
   { label: "Projects", to: "projects" },
+  { label: "Capabilities", to: "capabilities" },
+  { label: "Skills", to: "skills" },
+  { label: "Education", to: "education" },
   { label: "Contact", to: "contact" },
 ];
 
@@ -87,13 +86,9 @@ const Navbar = () => {
           href="/"
           className="transition-transform duration-300 hover:scale-105"
         >
-          <Image
-            src={img}
-            alt="Abdul Basit"
-            width={isScrolled ? 50 : 60}
-            height={isScrolled ? 50 : 60}
-            className="transition-all duration-500"
-          />
+          <span className="flex h-11 w-11 items-center justify-center rounded-full border border-white/15 text-sm font-bold tracking-wide text-white transition-colors hover:border-red-500">
+            RP
+          </span>
         </Link>
 
         {/* Desktop Menu */}

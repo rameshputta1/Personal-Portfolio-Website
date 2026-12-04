@@ -90,7 +90,11 @@ const ProjectDetails = async ({ params }: Props) => {
 
               <div className="flex flex-wrap gap-4 mt-4">
                 {project.demo && (
-                  <Link href={project.demo} target="_blank">
+                  <Link
+                    href={project.demo}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
                     <Button className="bg-red-600 hover:bg-red-700 text-white px-6 py-3 h-auto text-sm rounded-xl shadow-lg shadow-red-600/20 transition-all hover:scale-105 active:scale-95 flex gap-2 font-bold uppercase tracking-widest">
                       <Globe className="w-5 h-5" />
                       Live Preview
@@ -98,7 +102,11 @@ const ProjectDetails = async ({ params }: Props) => {
                   </Link>
                 )}
                 {project.code && (
-                  <Link href={project.code} target="_blank">
+                  <Link
+                    href={project.code}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
                     <Button
                       variant="outline"
                       className="border-white/10 bg-white/5 hover:bg-red-950/20 hover:text-red-500 hover:border-red-500/30 text-white px-6 py-3 h-auto text-sm rounded-xl transition-all hover:scale-105 active:scale-95 flex gap-2 font-bold uppercase tracking-widest"

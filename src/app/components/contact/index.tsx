@@ -1,9 +1,6 @@
 "use client";
 import Link from "next/link";
-import { BiLogoLinkedin } from "react-icons/bi";
-import { FaFacebook, FaStackOverflow } from "react-icons/fa";
-import { FaXTwitter } from "react-icons/fa6";
-import { IoLogoGithub, IoMdCall } from "react-icons/io";
+import { IoMdCall } from "react-icons/io";
 import { MdAlternateEmail } from "react-icons/md";
 import { personalData } from "@/../utils/Data/PersonalData";
 import ContactWithoutCaptcha from "./contact-without-captcha";
@@ -22,6 +19,7 @@ const ContactInfoCard = ({ href, label, value }: ContactLinkProps) => (
   <Link
     href={href}
     target="_blank"
+    rel="noopener noreferrer"
     className="group flex flex-col gap-2 py-6 border-b border-white/10 hover:border-red-500/50 transition-colors"
   >
     <span className="text-[10px] text-slate-500 uppercase tracking-widest font-bold">
@@ -80,76 +78,60 @@ function ContactSection() {
                   Direct Contact
                 </h3>
                 <div className="flex flex-col gap-4">
-                  <ContactInfoCard
-                    href={`mailto:${personalData.email}`}
-                    icon={MdAlternateEmail}
-                    label="Email"
-                    value={personalData.email}
-                    color="#ef4444"
-                  />
-                  <ContactInfoCard
-                    href={`tel:${personalData.phone}`}
-                    icon={IoMdCall}
-                    label="Phone"
-                    value={personalData.phone}
-                    color="#dc2626"
-                  />
-                  <ContactInfoCard
-                    href="#"
-                    icon={MapPin}
-                    label="Location"
-                    value={personalData.address}
-                    color="#991b1b"
-                  />
-                </div>
-              </div>
-            </SectionReveal>
-
-            <SectionReveal direction="left" delay={0.2}>
-              <div className="flex flex-col gap-6">
-                <h3 className="text-xl font-bold text-white">
-                  Social Presence
-                </h3>
-                <div className="flex flex-wrap gap-4">
-                  {[
-                    {
-                      href: personalData.github,
-                      icon: IoLogoGithub,
-                      color: "#ffffff",
-                    },
-                    {
-                      href: personalData.linkedIn,
-                      icon: BiLogoLinkedin,
-                      color: "#0077b5",
-                    },
-                    {
-                      href: personalData.twitter,
-                      icon: FaXTwitter,
-                      color: "#1da1f2",
-                    },
-                    {
-                      href: personalData.stackOverflow,
-                      icon: FaStackOverflow,
-                      color: "#f48024",
-                    },
-                    {
-                      href: personalData.facebook,
-                      icon: FaFacebook,
-                      color: "#1877f2",
-                    },
-                  ].map((social, idx) => (
-                    <Link
-                      key={idx}
-                      href={social.href}
-                      target="_blank"
-                      className="w-14 h-14 rounded-2xl border border-white/5 bg-white/[0.02] flex items-center justify-center hover:bg-white/[0.05] hover:border-white/20 hover:scale-110 transition-all duration-300"
-                    >
-                      <social.icon
-                        className="w-6 h-6"
-                        style={{ color: social.color }}
-                      />
-                    </Link>
-                  ))}
+                  {personalData.email && (
+                    <ContactInfoCard
+                      href={`mailto:${personalData.email}`}
+                      icon={MdAlternateEmail}
+                      label="Email"
+                      value={personalData.email}
+                      color="#ef4444"
+                    />
+                  )}
+                  {personalData.phone && (
+                    <ContactInfoCard
+                      href={`tel:${personalData.phone}`}
+                      icon={IoMdCall}
+                      label="Phone"
+                      value={personalData.phone}
+                      color="#dc2626"
+                    />
+                  )}
+                  {personalData.address && (
+                    <ContactInfoCard
+                      href="#"
+                      icon={MapPin}
+                      label="Location"
+                      value={personalData.address}
+                      color="#991b1b"
+                    />
+                  )}
+                  {personalData.github && (
+                    <ContactInfoCard
+                      href={personalData.github}
+                      icon={IoMdCall}
+                      label="GitHub"
+                      value="github.com/rameshputta1"
+                      color="#ffffff"
+                    />
+                  )}
+                  {personalData.linkedIn && (
+                    <ContactInfoCard
+                      href={personalData.linkedIn}
+                      icon={IoMdCall}
+                      label="LinkedIn"
+                      value="linkedin.com/in/ramesh-putta-1ba12b408"
+                      color="#0a66c2"
+                    />
+                  )}
+                  {personalData.twitter && (
+                    <ContactInfoCard
+                      href={personalData.twitter}
+                      icon={IoMdCall}
+                      label="X"
+                      value="x.com/ramesh232232"
+                      color="#ffffff"
+                    />
+                  )}
                 </div>
               </div>
             </SectionReveal>

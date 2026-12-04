@@ -5,6 +5,8 @@ import HeroSection from "./components/hero-section/page";
 import Projects from "./components/projects/index";
 import Skills from "./components/skills/page";
 import SectionReveal from "./components/SectionReveal";
+import Education from "./components/education/page";
+import Capabilities from "./components/capabilities/page";
 
 import "./css/card.css";
 export default function Home() {
@@ -17,7 +19,11 @@ export default function Home() {
       </SectionReveal>
 
       <SectionReveal>
-        <Experience />
+        <Projects />
+      </SectionReveal>
+
+      <SectionReveal>
+        <Capabilities />
       </SectionReveal>
 
       <SectionReveal>
@@ -25,7 +31,11 @@ export default function Home() {
       </SectionReveal>
 
       <SectionReveal>
-        <Projects />
+        <Education />
+      </SectionReveal>
+
+      <SectionReveal>
+        <Experience />
       </SectionReveal>
 
       <SectionReveal>

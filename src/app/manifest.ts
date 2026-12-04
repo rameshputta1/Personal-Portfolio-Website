@@ -2,9 +2,9 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Abdul Basit Portfolio",
-    short_name: "Abdul Basit",
-    description: "A portfolio Progressive Web App built by Abdul Basit",
+    name: "Ramesh Putta Portfolio",
+    short_name: "Ramesh Putta",
+    description: "A portfolio Progressive Web App built by Ramesh Putta",
     start_url: "/",
     display: "standalone",
     background_color: "#000000",
