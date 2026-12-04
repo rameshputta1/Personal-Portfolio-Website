@@ -1,6 +1,5 @@
 "use client";
 
-import emailjs from "@emailjs/browser";
 import React, { useState } from "react";
 import { TbMailForward } from "react-icons/tb";
 import { toast } from "react-toastify";
@@ -35,36 +34,20 @@ const ContactWithoutCaptcha = () => {
       setError({ ...error, required: false });
     }
 
-    const serviceID = process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID ?? "";
-    const templateID = process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID ?? "";
-    const options = {
-      publicKey: process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY ?? "",
-    };
-
-    if (!serviceID || !templateID || !options.publicKey) {
-      setIsLoading(false);
-      toast.info(
-        "Contact form setup is pending. Please add EmailJS environment variables.",
-      );
-      return;
-    }
-
-    const templateParams = {
-      from_name: input.name,
-      email: input.email,
-      message: `${input.message} \nEmail: ${input.email}`,
-    };
-
     try {
       setIsLoading(true);
-      const res = await emailjs.send(
-        serviceID,
-        templateID,
-        templateParams,
-        options,
-      );
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(input),
+      });
+      const result = await response.json();
 
-      if (res.status === 200) {
+      if (!response.ok) {
+        throw new Error(result.error || "Unable to send your message.");
+      }
+
+      if (response.ok) {
         toast.success("Message sent successfully!");
         setIsLoading(false);
         setInput({
@@ -91,7 +74,7 @@ const ContactWithoutCaptcha = () => {
             Send a Message
           </h3>
           <p className="text-slate-400 text-sm">
-            I'll get back to you within 24 hours.
+            Your message is sent to my configured inbox and is not published.
           </p>
         </div>
 

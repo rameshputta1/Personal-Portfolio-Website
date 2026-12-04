@@ -55,8 +55,8 @@ function ContactSection() {
               </span>
             </h2>
             <p className="text-slate-400 text-lg max-w-2xl text-center">
-              Have a project in mind or just want to say hi? I'm always open to
-              discussing new opportunities and creative ideas.
+              Have a project in mind or just want to say hi? Send me a private
+              message using the form or reach out through my profiles.
             </p>
           </div>
         </SectionReveal>

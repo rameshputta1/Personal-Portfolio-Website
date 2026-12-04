@@ -1,30 +1,30 @@
 if (!self.define) {
   let e,
     s = {};
-  const a = (a, i) => (
-    (a = new URL(a + ".js", i).href),
-    s[a] ||
+  const i = (i, a) => (
+    (i = new URL(i + ".js", a).href),
+    s[i] ||
       new Promise((s) => {
         if ("document" in self) {
           const e = document.createElement("script");
-          ((e.src = a), (e.onload = s), document.head.appendChild(e));
-        } else ((e = a), importScripts(a), s());
+          ((e.src = i), (e.onload = s), document.head.appendChild(e));
+        } else ((e = i), importScripts(i), s());
       }).then(() => {
-        let e = s[a];
-        if (!e) throw new Error(`Module ${a} didn’t register its module`);
+        let e = s[i];
+        if (!e) throw new Error(`Module ${i} didn’t register its module`);
         return e;
       })
   );
-  self.define = (i, c) => {
+  self.define = (a, c) => {
     const n =
       e ||
       ("document" in self ? document.currentScript.src : "") ||
       location.href;
     if (s[n]) return;
-    let l = {};
-    const o = (e) => a(e, n),
-      r = { module: { uri: n }, exports: l, require: o };
-    s[n] = Promise.all(i.map((e) => r[e] || o(e))).then((e) => (c(...e), l));
+    let o = {};
+    const l = (e) => i(e, n),
+      r = { module: { uri: n }, exports: o, require: l };
+    s[n] = Promise.all(a.map((e) => r[e] || l(e))).then((e) => (c(...e), o));
   };
 }
 define(["./workbox-f1770938"], function (e) {
@@ -235,12 +235,20 @@ define(["./workbox-f1770938"], function (e) {
           revision: "14e1dcd6ea8afc2ba2f5ac14623400fc",
         },
         {
+          url: "/_next/static/2oG_PvByCTiLgxurg6QBi/_buildManifest.js",
+          revision: "8352b767a2c28fe7182a4d9f16d90fec",
+        },
+        {
+          url: "/_next/static/2oG_PvByCTiLgxurg6QBi/_ssgManifest.js",
+          revision: "b6652df95db52feb4daf4eca35380933",
+        },
+        {
           url: "/_next/static/chunks/125-18706ee4ef974e82.js",
-          revision: "u-wnTS8Q7LR5Djf7xMzcg",
+          revision: "2oG_PvByCTiLgxurg6QBi",
         },
         {
           url: "/_next/static/chunks/143-377a9f827cbd9268.js",
-          revision: "u-wnTS8Q7LR5Djf7xMzcg",
+          revision: "2oG_PvByCTiLgxurg6QBi",
         },
         {
           url: "/_next/static/chunks/203.2b4c1ee4fbe3a7cf.js",
@@ -252,123 +260,127 @@ define(["./workbox-f1770938"], function (e) {
         },
         {
           url: "/_next/static/chunks/300-965d3a8ca48a6752.js",
-          revision: "u-wnTS8Q7LR5Djf7xMzcg",
+          revision: "2oG_PvByCTiLgxurg6QBi",
         },
         {
           url: "/_next/static/chunks/30a37ab2-743174d6a315d306.js",
-          revision: "u-wnTS8Q7LR5Djf7xMzcg",
+          revision: "2oG_PvByCTiLgxurg6QBi",
         },
         {
           url: "/_next/static/chunks/455-9626699e291c96d7.js",
-          revision: "u-wnTS8Q7LR5Djf7xMzcg",
+          revision: "2oG_PvByCTiLgxurg6QBi",
         },
         {
           url: "/_next/static/chunks/4bd1b696-69b5a592377d34e0.js",
-          revision: "u-wnTS8Q7LR5Djf7xMzcg",
+          revision: "2oG_PvByCTiLgxurg6QBi",
         },
         {
           url: "/_next/static/chunks/525-68b8e18f0e9fe980.js",
-          revision: "u-wnTS8Q7LR5Djf7xMzcg",
+          revision: "2oG_PvByCTiLgxurg6QBi",
         },
         {
           url: "/_next/static/chunks/565-9905b837a3dc7548.js",
-          revision: "u-wnTS8Q7LR5Djf7xMzcg",
+          revision: "2oG_PvByCTiLgxurg6QBi",
         },
         {
           url: "/_next/static/chunks/5e22fd23-34a552b4d5ed3104.js",
-          revision: "u-wnTS8Q7LR5Djf7xMzcg",
+          revision: "2oG_PvByCTiLgxurg6QBi",
         },
         {
           url: "/_next/static/chunks/615-31c3213430a7f925.js",
-          revision: "u-wnTS8Q7LR5Djf7xMzcg",
+          revision: "2oG_PvByCTiLgxurg6QBi",
         },
         {
-          url: "/_next/static/chunks/618-b214d24ea8bb7192.js",
-          revision: "u-wnTS8Q7LR5Djf7xMzcg",
+          url: "/_next/static/chunks/632-afe0f6b89f4876c2.js",
+          revision: "2oG_PvByCTiLgxurg6QBi",
         },
         {
           url: "/_next/static/chunks/795d4814-46cd38a11f1cc7ac.js",
-          revision: "u-wnTS8Q7LR5Djf7xMzcg",
+          revision: "2oG_PvByCTiLgxurg6QBi",
         },
         {
           url: "/_next/static/chunks/845-36eaf52a3d93766b.js",
-          revision: "u-wnTS8Q7LR5Djf7xMzcg",
+          revision: "2oG_PvByCTiLgxurg6QBi",
         },
         {
           url: "/_next/static/chunks/910-b81c42b7c62d88c5.js",
-          revision: "u-wnTS8Q7LR5Djf7xMzcg",
+          revision: "2oG_PvByCTiLgxurg6QBi",
         },
         {
           url: "/_next/static/chunks/app/_not-found/page-8a896b67466a7c2f.js",
-          revision: "u-wnTS8Q7LR5Djf7xMzcg",
+          revision: "2oG_PvByCTiLgxurg6QBi",
+        },
+        {
+          url: "/_next/static/chunks/app/api/contact/route-93e428f1b20856dd.js",
+          revision: "2oG_PvByCTiLgxurg6QBi",
         },
         {
           url: "/_next/static/chunks/app/components/about/page-5cd8b2aa607b7aea.js",
-          revision: "u-wnTS8Q7LR5Djf7xMzcg",
+          revision: "2oG_PvByCTiLgxurg6QBi",
         },
         {
-          url: "/_next/static/chunks/app/components/capabilities/page-f4a815b7476b713b.js",
-          revision: "u-wnTS8Q7LR5Djf7xMzcg",
+          url: "/_next/static/chunks/app/components/capabilities/page-30117e7f315c996b.js",
+          revision: "2oG_PvByCTiLgxurg6QBi",
         },
         {
           url: "/_next/static/chunks/app/components/education/page-bf7f428e5c0b9379.js",
-          revision: "u-wnTS8Q7LR5Djf7xMzcg",
+          revision: "2oG_PvByCTiLgxurg6QBi",
         },
         {
           url: "/_next/static/chunks/app/components/experience/page-4966eb8eb4eadee8.js",
-          revision: "u-wnTS8Q7LR5Djf7xMzcg",
+          revision: "2oG_PvByCTiLgxurg6QBi",
         },
         {
           url: "/_next/static/chunks/app/components/hero-section/page-7ed827c40f6788f8.js",
-          revision: "u-wnTS8Q7LR5Djf7xMzcg",
+          revision: "2oG_PvByCTiLgxurg6QBi",
         },
         {
           url: "/_next/static/chunks/app/components/skills/page-2d8f2297378b1ef6.js",
-          revision: "u-wnTS8Q7LR5Djf7xMzcg",
+          revision: "2oG_PvByCTiLgxurg6QBi",
         },
         {
           url: "/_next/static/chunks/app/layout-dada2cf824b439e8.js",
-          revision: "u-wnTS8Q7LR5Djf7xMzcg",
+          revision: "2oG_PvByCTiLgxurg6QBi",
         },
         {
-          url: "/_next/static/chunks/app/page-bc11f59dbfd93007.js",
-          revision: "u-wnTS8Q7LR5Djf7xMzcg",
+          url: "/_next/static/chunks/app/page-84e4c7cd879a4698.js",
+          revision: "2oG_PvByCTiLgxurg6QBi",
         },
         {
           url: "/_next/static/chunks/app/projects/%5Bid%5D/page-7171bc0bb2f3bbbb.js",
-          revision: "u-wnTS8Q7LR5Djf7xMzcg",
+          revision: "2oG_PvByCTiLgxurg6QBi",
         },
         {
           url: "/_next/static/chunks/app/projects/page-f02738e37c82414a.js",
-          revision: "u-wnTS8Q7LR5Djf7xMzcg",
+          revision: "2oG_PvByCTiLgxurg6QBi",
         },
         {
           url: "/_next/static/chunks/c15bf2b0-ab03a155d0d7e7fd.js",
-          revision: "u-wnTS8Q7LR5Djf7xMzcg",
+          revision: "2oG_PvByCTiLgxurg6QBi",
         },
         {
           url: "/_next/static/chunks/f8025e75-798c90b793983ffc.js",
-          revision: "u-wnTS8Q7LR5Djf7xMzcg",
+          revision: "2oG_PvByCTiLgxurg6QBi",
         },
         {
           url: "/_next/static/chunks/framework-d29117d969504448.js",
-          revision: "u-wnTS8Q7LR5Djf7xMzcg",
+          revision: "2oG_PvByCTiLgxurg6QBi",
         },
         {
           url: "/_next/static/chunks/main-8447b526b8a49ddb.js",
-          revision: "u-wnTS8Q7LR5Djf7xMzcg",
+          revision: "2oG_PvByCTiLgxurg6QBi",
         },
         {
           url: "/_next/static/chunks/main-app-6c40186fc0710c18.js",
-          revision: "u-wnTS8Q7LR5Djf7xMzcg",
+          revision: "2oG_PvByCTiLgxurg6QBi",
         },
         {
           url: "/_next/static/chunks/pages/_app-60989c630625b0d6.js",
-          revision: "u-wnTS8Q7LR5Djf7xMzcg",
+          revision: "2oG_PvByCTiLgxurg6QBi",
         },
         {
           url: "/_next/static/chunks/pages/_error-8a20a8cc0e244b4c.js",
-          revision: "u-wnTS8Q7LR5Djf7xMzcg",
+          revision: "2oG_PvByCTiLgxurg6QBi",
         },
         {
           url: "/_next/static/chunks/polyfills-42372ed130431b0a.js",
@@ -376,7 +388,7 @@ define(["./workbox-f1770938"], function (e) {
         },
         {
           url: "/_next/static/chunks/webpack-7a38f7657df9db57.js",
-          revision: "u-wnTS8Q7LR5Djf7xMzcg",
+          revision: "2oG_PvByCTiLgxurg6QBi",
         },
         {
           url: "/_next/static/css/511af4946f37bec8.css",
@@ -393,14 +405,6 @@ define(["./workbox-f1770938"], function (e) {
         {
           url: "/_next/static/media/463dafcda517f24f-s.p.woff",
           revision: "cbeb6d2d96eaa268b4b5beb0b46d9632",
-        },
-        {
-          url: "/_next/static/u-wnTS8Q7LR5Djf7xMzcg/_buildManifest.js",
-          revision: "9a41cb49d291c91fc6d4964a626b385c",
-        },
-        {
-          url: "/_next/static/u-wnTS8Q7LR5Djf7xMzcg/_ssgManifest.js",
-          revision: "b6652df95db52feb4daf4eca35380933",
         },
         {
           url: "/chatx-preview.png",
@@ -973,10 +977,10 @@ define(["./workbox-f1770938"], function (e) {
       "GET",
     ),
     e.registerRoute(
-      ({ request: e, url: { pathname: s }, sameOrigin: a }) =>
+      ({ request: e, url: { pathname: s }, sameOrigin: i }) =>
         "1" === e.headers.get("RSC") &&
         "1" === e.headers.get("Next-Router-Prefetch") &&
-        a &&
+        i &&
         !s.startsWith("/api/"),
       new e.NetworkFirst({
         cacheName: "pages-rsc-prefetch",
@@ -987,8 +991,8 @@ define(["./workbox-f1770938"], function (e) {
       "GET",
     ),
     e.registerRoute(
-      ({ request: e, url: { pathname: s }, sameOrigin: a }) =>
-        "1" === e.headers.get("RSC") && a && !s.startsWith("/api/"),
+      ({ request: e, url: { pathname: s }, sameOrigin: i }) =>
+        "1" === e.headers.get("RSC") && i && !s.startsWith("/api/"),
       new e.NetworkFirst({
         cacheName: "pages-rsc",
         plugins: [

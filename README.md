@@ -79,13 +79,22 @@ Then visit: [http://localhost:3000](http://localhost:3000)
 
 ## 🧪 Environment Variables
 
-Copy `.env.example` and create `.env.local`:
+Add these variables to `.env.local` for local development:
 
 ```env
-NEXT_PUBLIC_EMAILJS_SERVICE_ID=
-NEXT_PUBLIC_EMAILJS_TEMPLATE_ID=
-NEXT_PUBLIC_EMAILJS_PUBLIC_KEY=
+EMAILJS_SERVICE_ID=
+EMAILJS_TEMPLATE_ID=
+EMAILJS_PUBLIC_KEY=
+CONTACT_RECIPIENT_EMAIL=
 ```
+
+The contact form submits to a server route. Set `CONTACT_RECIPIENT_EMAIL` to
+your private inbox in local `.env.local` and Vercel environment settings; do not
+add it to a `NEXT_PUBLIC_` variable. In the EmailJS template, set **To Email**
+to `{{to_email}}` and leave CC/BCC recipients empty. The recipient is assigned
+by the server and is not accepted from the visitor's form submission. If these
+settings are missing, the endpoint rejects submissions instead of sending them
+to an unknown recipient.
 
 ---
 
