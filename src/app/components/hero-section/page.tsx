@@ -9,7 +9,7 @@ const HeroSection = () => (
   <section className="relative flex min-h-[88vh] items-center overflow-hidden border-b border-white/5 py-20">
     <div className="absolute right-[-12rem] top-[-12rem] h-[32rem] w-[32rem] rounded-full border border-red-500/10" />
     <div className="container relative z-10 mx-auto px-4 lg:px-8">
-      <div className="grid items-end gap-14 lg:grid-cols-[1fr_280px]">
+      <div className="grid items-end gap-14 lg:grid-cols-[1fr_280px] lg:gap-8">
         <div>
           <p className="mb-8 text-xs font-bold uppercase tracking-[0.35em] text-red-500">
             01 / Introduction

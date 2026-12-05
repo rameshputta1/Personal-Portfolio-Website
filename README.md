@@ -77,24 +77,37 @@ Then visit: [http://localhost:3000](http://localhost:3000)
 
 ---
 
+## ➕ Adding a Project
+
+Add a new object to `utils/Data/projects-data.ts` and give it a unique `id`.
+Include the project's name, description, tools, role, code/demo links, date,
+image paths, and a `highlights` array describing key features. Put preview
+images in `public/` and reference them with paths such as
+`/my-project-preview.png`. Use an empty string for links you do not have. The
+homepage shows the first three entries; the `/projects` page and project detail
+pages include all entries.
+
+---
+
 ## 🧪 Environment Variables
 
-Add these variables to `.env.local` for local development:
+Copy `example.env` to `.env.local` for local development. Set up an EmailJS
+service and template, then add the service ID, template ID, and public key:
 
 ```env
 EMAILJS_SERVICE_ID=
 EMAILJS_TEMPLATE_ID=
 EMAILJS_PUBLIC_KEY=
-CONTACT_RECIPIENT_EMAIL=
+CONTACT_RECIPIENT_EMAIL=your-email@example.com
 ```
 
-The contact form submits to a server route. Set `CONTACT_RECIPIENT_EMAIL` to
-your private inbox in local `.env.local` and Vercel environment settings; do not
-add it to a `NEXT_PUBLIC_` variable. In the EmailJS template, set **To Email**
-to `{{to_email}}` and leave CC/BCC recipients empty. The recipient is assigned
-by the server and is not accepted from the visitor's form submission. If these
-settings are missing, the endpoint rejects submissions instead of sending them
-to an unknown recipient.
+The contact form sends messages through EmailJS to
+`CONTACT_RECIPIENT_EMAIL`. In the EmailJS template, set **To Email** to
+`{{to_email}}` and leave CC/BCC recipients empty. The visitor's email is
+available to the template as `{{email}}` and can be used as the reply-to
+address. The recipient is set by the server, not by the visitor. Add the same
+environment variables in Vercel before deploying; do not use a `NEXT_PUBLIC_`
+prefix. The form will not send until the EmailJS IDs and key are configured.
 
 ---
 
@@ -114,8 +127,5 @@ This project is open-source and available under the [MIT License](LICENSE).
 
 Got a project in mind or just want to say hi?
 
-📧 Professional email can be added to `utils/Data/PersonalData.ts` when available.
-
-```
-
-```
+📧 Contact form messages are sent to the inbox configured by
+`CONTACT_RECIPIENT_EMAIL`.
